@@ -1,0 +1,10 @@
+.dashboard-container {
+  margin-top: 80px; /* Adjust based on your header height */
+  padding: 20px;
+  width: 100%;
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
